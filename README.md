@@ -8,6 +8,22 @@ A collection of agent skills for building production-ready Ionic Capacitor mobil
 npx skills add erkamyaman/ionic-capacitor-skills
 ```
 
+**Codex**
+
+```bash
+codex plugin marketplace add erkamyaman/ionic-capacitor-skills
+codex plugin add ionic-capacitor-skills@ionic-capacitor-skills
+```
+
+**Claude Code**
+
+```text
+/plugin marketplace add erkamyaman/ionic-capacitor-skills
+/plugin install ionic-capacitor-skills@ionic-capacitor-skills
+```
+
+Choose an install scope in the plugin details panel to finish installing.
+
 ## Available Skills
 
 ### Core (framework scaffolds + shared concerns)

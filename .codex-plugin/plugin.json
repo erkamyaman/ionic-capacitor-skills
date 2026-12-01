@@ -1,0 +1,17 @@
+{
+  "name": "ionic-capacitor-skills",
+  "version": "2.1.0",
+  "description": "Build Ionic Capacitor apps with Angular, React, or Vue.",
+  "author": {
+    "name": "erkamyaman"
+  },
+  "homepage": "https://github.com/erkamyaman/ionic-capacitor-skills",
+  "repository": "https://github.com/erkamyaman/ionic-capacitor-skills",
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Ionic Capacitor Skills",
+    "shortDescription": "Build Ionic Capacitor apps with Angular, React, or Vue.",
+    "category": "Coding"
+  }
+}
