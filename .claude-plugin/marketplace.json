@@ -1,0 +1,13 @@
+{
+  "name": "ionic-capacitor-skills",
+  "owner": {
+    "name": "erkamyaman"
+  },
+  "plugins": [
+    {
+      "name": "ionic-capacitor-skills",
+      "source": "./",
+      "description": "Build Ionic Capacitor apps with Angular, React, or Vue."
+    }
+  ]
+}
