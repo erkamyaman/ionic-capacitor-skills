@@ -22,6 +22,8 @@ codex plugin add ionic-capacitor-skills@ionic-capacitor-skills
 /plugin install ionic-capacitor-skills@ionic-capacitor-skills
 ```
 
+Choose an install scope in the plugin details panel to finish installing.
+
 ## Available Skills
 
 ### Core (framework scaffolds + shared concerns)
